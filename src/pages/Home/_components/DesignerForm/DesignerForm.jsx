@@ -1,0 +1,32 @@
+import Input from 'components/Input/Input';
+import React from 'react';
+
+const DesignerForm = () => {
+  const c = 12;
+  return (
+    <section className="mt-[20px] mb-[20px]">
+      <h1 className="pl-[20px] text-[25px] font-semibold text-neutral-700">
+        Consult a Designer
+      </h1>
+      <form className="flex flex-col gap-[12px]">
+        <div className="flex flex-col gap-[12px]  w-[90%] m-auto">
+          <Input placeholder="Write your name" />
+          <Input placeholder="Write your email" type="email" />
+          <Input placeholder="Write your phone number" type="number" />
+          <Input placeholder="Write your adress pincode" type="number" />
+          <button
+            type="submit"
+            className="flex justify-center gap-[10px] bottom-[20px] rounded-[10px] shadow-1 py-2 px-4 mt-[12px] bg-red-500 text-white"
+          >
+            <p>Start Your Free Trial </p>
+            <button className="bg-[#ffdf11] button-new text-neutral-900 text-[12px] px-2 h-[fit-content]">
+              New
+            </button>
+          </button>
+        </div>
+      </form>
+    </section>
+  );
+};
+
+export default DesignerForm;
