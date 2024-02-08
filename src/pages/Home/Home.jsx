@@ -45,7 +45,6 @@ const Home = () => (
     <HomeSwipers swiperContent={swiperContent} />
     <HomeSwipers swiperContent={swiperContent} />
     <Estimates />
-    <Footer />
   </div>
 );
 

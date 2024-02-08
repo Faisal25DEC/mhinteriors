@@ -15,6 +15,7 @@ module.exports = {
   },
   rules: {
     // 'import/prefer-default-export': ['off', { target: 'single' }]
+    'react/jsx-indent': 'off',
     'jsx-a11y/mouse-events-have-key-events': 'off',
     'linebreak-style': 0,
     'jsx-a11y/label-has-associated-control': 'off',
