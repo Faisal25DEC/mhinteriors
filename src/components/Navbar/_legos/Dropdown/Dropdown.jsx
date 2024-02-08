@@ -7,7 +7,7 @@ const Dropdown = () => {
   const [showDropdown, setShowDropdown] = useState(false);
 
   return (
-    <div className="relative min-w-[105px]">
+    <div className="relative min-w-[105px] md:hidden">
       <button
         onClick={() => setShowDropdown(true)}
         className="px-[15px] py-[7px] bg-bgGold text-neutral-800 font-semibold text-[12px]"

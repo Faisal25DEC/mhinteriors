@@ -4,7 +4,7 @@ import React from 'react';
 const DesignerForm = () => {
   const c = 12;
   return (
-    <section className="mt-[20px] mb-[20px]">
+    <section className="block md:hidden mt-[20px] mb-[20px]">
       <h1 className="pl-[20px] text-[25px] font-semibold text-neutral-700">
         Consult a Designer
       </h1>
@@ -16,7 +16,7 @@ const DesignerForm = () => {
           <Input placeholder="Write your adress pincode" type="number" />
           <button
             type="submit"
-            className="flex justify-center gap-[10px] bottom-[20px] rounded-[10px] shadow-1 py-2 px-4 mt-[12px] bg-red-500 text-white"
+            className="flex justify-center gap-[10px] bottom-[20px] rounded-[10px] shadow-1 py-2 px-4 mt-[12px] bg-bgPrimary text-white"
           >
             <p>Start Your Free Trial </p>
             <button className="bg-[#ffdf11] button-new text-neutral-900 text-[12px] px-2 h-[fit-content]">

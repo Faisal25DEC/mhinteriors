@@ -12,7 +12,10 @@ const Design = () => {
   return (
     <>
       <Banner />
-      <CardList />
+      <div className="flex flex-col gap-[15px] mt-[25px]">
+        <h1 className="text-center font-medium text-[20px]">Our Projects</h1>
+        <CardList />
+      </div>
 
       <div className="w-[95%]  m-auto md:pt-[50px] flex flex-col gap-[5px]">
         <h1 className="text-center text-[24px] text-neutral-700 font-medium">

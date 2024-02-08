@@ -2,6 +2,7 @@ import CustomSwiper from 'components/Swiper/Swiper';
 import { SwiperSlide } from 'swiper/react';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { breakpoints } from '.';
 
 const HomeSwipers = ({ swiperContent }) => {
   const [showTitle, setShowTitle] = useState(null);
@@ -21,11 +22,12 @@ const HomeSwipers = ({ swiperContent }) => {
   };
   return (
     <div className="w-[90%] m-auto py-[20px] flex flex-col gap-[10px]">
-      <div className="flex justify-between items-center w-[95%] m-auto">
-        <h1>Title</h1>
+      <div className="flex justify-between items-center w-[98%] m-auto">
+        <h1 className="text-[20px] font-semibold">Title</h1>
         <p className="text-red-500 text-[14px] text-underline">See All</p>
       </div>
       <CustomSwiper
+        breakpoints={breakpoints}
         swiperSlideContent={swiperContent.map((item, index) => (
           <SwiperSlide style={{ minHeight: '300px' }}>
             <div className="overflow-hidden rounded-md shadow-1 h-[250px] object-cover">

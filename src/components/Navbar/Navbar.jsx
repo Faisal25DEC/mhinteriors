@@ -5,6 +5,7 @@ import { Link, useLocation } from 'react-router-dom';
 import Logo from 'assets/Icons/Home/Navbar/Logo';
 import { sidebarLinks1 } from '.';
 import Dropdown from './_legos/Dropdown/Dropdown';
+import NavRight from './_legos/NavRight/NavRight';
 
 const Navbar = () => {
   const [showSidebar, setShowSidebar] = useState(false);
@@ -52,7 +53,7 @@ const Navbar = () => {
         <nav className="flex justify-between items-center w-[95%] m-auto">
           <div className="flex items-center gap-[8px]">
             <button onClick={() => setShowSidebar(true)}>
-              <Icon icon="ci:hamburger-md" className="w-8 h-6" />
+              <Icon icon="ci:hamburger-md" className="w-8 h-6 md:hidden" />
             </button>{' '}
             <Logo w="140px" />
           </div>
@@ -89,9 +90,13 @@ const Navbar = () => {
             />
           )}
           <Dropdown />
+          <NavRight />
+          <button className="hidden md:block py-[5px] px-[10px] bg-primaryC text-white text-[14px] font-medium">
+            Know More
+          </button>
         </nav>
       </div>
-      <div className="bottom-0 h-[60px] flex items-center justify-center bg-white fixed z-[9999999]  gap-[20px]  w-full m-auto">
+      <div className="bottom-0 md:hidden h-[60px] flex items-center justify-center bg-white fixed z-[9999999]  gap-[20px]  w-full m-auto">
         <div className="flex items-end justify-center gap-[30px] w-[95%] ">
           <div className="flex flex-col items-center gap-[0px]">
             <Icon

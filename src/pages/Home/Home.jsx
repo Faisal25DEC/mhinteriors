@@ -30,6 +30,22 @@ const swiperContent = [
     title: 'title',
     img: SS1,
   },
+  {
+    title: 'title',
+    img: SS1,
+  },
+  {
+    title: 'title',
+    img: SS1,
+  },
+  {
+    title: 'title',
+    img: SS1,
+  },
+  {
+    title: 'title',
+    img: SS1,
+  },
 ];
 const Home = () => (
   <div className="w-full mt-[68px]">

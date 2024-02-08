@@ -4,14 +4,18 @@ import { cardListItems } from '.';
 const CardList = () => (
   <div className="grid grid-cols-1  md:grid-cols-3 lg:grid-cols-4 w-[90%] m-auto place-items-center py-[20px] gap-[20px]">
     {cardListItems.map((item) => (
-      <div className="w-[300px] h-[300px] shadow-1 relative">
+      <div className="flex flex-col gap-[10px]  shadow-1 relative pb-[10px]">
         <img
           src={item.img}
           alt="project"
-          className="w-full h-full object-cover"
+          className="w-[300px] h-[300px] object-cover"
         />
-        <div className="bg-bgSecondary absolute right-[5%] bottom-[5%] py-[10px] px-[8px] text-white ">
+        <div className="bg-bgSecondary absolute right-[5%] bottom-[20%] py-[10px] px-[8px] text-white ">
           2 BHK
+        </div>
+        <div className="py-[10px] px-[10px] flex flex-col gap-[10px]">
+          <p className="text-[16px]">{item.desc}</p>
+          <p className="text-[12px] font-medium">Size: {item.size}</p>
         </div>
       </div>
     ))}
