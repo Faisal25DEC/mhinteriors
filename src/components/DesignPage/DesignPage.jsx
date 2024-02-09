@@ -1,22 +1,31 @@
 import React from 'react';
 
 import CustomAccordion from 'components/Accordion/Accordion';
+import DesignerFormDesktop from 'pages/Home/_components/DesignerFormDesktop/DesignerFormDesktop';
 
-const DesignPage = ({ cardList, heading, BannerImage }) => (
+const DesignPage = ({ cardList, heading, BannerImage, BannerDesktop }) => (
   <>
     <div className="mt-[65px]">
       <div className="relative w-full ">
         <img
-          className="w-full max-h-[200px] object-cover"
+          className="w-full md:hidden max-h-[200px] object-cover"
           src={BannerImage}
+          alt="banner"
+        />
+        <img
+          className="w-full max-h-[500px] object-cover hidden md:block"
+          src={BannerDesktop}
           alt="banner"
         />
         <div className="absolute bottom-[25px] left-[25px] text-white text-[25px] font-bold">
           <h1>{heading}</h1>
         </div>
+        <div className="absolute w-[25%] bottom-[-50%] right-[2%] hidden md:block">
+          <DesignerFormDesktop />
+        </div>
       </div>
     </div>
-    <div className="flex flex-col gap-[20px] pt-[30px]">
+    <div className="flex flex-col gap-[20px] pt-[25px] md:pt-[120px]">
       <h1 className="font-semibold text-[24px] text-center">Our Projects</h1>
       <div className="w-[95%] md:w-[80%] m-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-[30px] pt-[20px]">
         {cardList.map((item) =>
@@ -37,9 +46,9 @@ const DesignPage = ({ cardList, heading, BannerImage }) => (
               </div>
             </div>
           ) : (
-            <div className="flex h-[300px] py-[20px] justify-center gap-[20px]  flex-col items-center px-[20px]">
+            <div className="flex h-[300px] py-[30px] justify-center gap-[20px]  flex-col items-center px-[20px]">
               <h3 className="font-semibold text-[20px]">TIP : {item.tip}</h3>
-              <p className="leading-[130%] text-center">
+              <p className="leading-[130%] text-[16px] text-neutral-700 font-[400 ] tracking-[1px] text-center px-[30px]">
                 Enim laboris esse do cillum officia ea excepteur pariatur
                 consectetur. Mollit mollit duis non consectetur commodo eu amet
                 adipisicing culpa esse deserunt sint. Incididunt laborum Lorem

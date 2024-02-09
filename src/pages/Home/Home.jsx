@@ -2,51 +2,13 @@ import React from 'react';
 import InfiniteHorizontalScroll from 'components/InfniteHorizontalScroll/InfiniteHorizontalScroll';
 import CustomSwiper from 'components/Swiper/Swiper';
 import { SwiperSlide } from 'swiper/react';
-import SS1 from 'assets/Images/Home/SwiperSection1/SS1.jpg';
 import Footer from 'components/Footer/Footer';
 import Hero from './_components/Hero/Hero';
 import DesignerForm from './_components/DesignerForm/DesignerForm';
 import HomeSwipers from './_components/HomeSwipers/HomeSwipers';
 import Estimates from './_components/Estimates/Estimates';
+import { swiperContent1, swiperContent2 } from '.';
 
-const swiperContent = [
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-  {
-    title: 'title',
-    img: SS1,
-  },
-];
 const Home = () => (
   <div className="w-full mt-[68px]">
     <Hero />
@@ -56,10 +18,10 @@ const Home = () => (
       <InfiniteHorizontalScroll />
     </div>
 
-    <HomeSwipers swiperContent={swiperContent} />
-    <HomeSwipers swiperContent={swiperContent} />
-    <HomeSwipers swiperContent={swiperContent} />
-    <HomeSwipers swiperContent={swiperContent} />
+    <HomeSwipers swiperContent={swiperContent1} />
+    <HomeSwipers swiperContent={swiperContent2} />
+    <HomeSwipers swiperContent={swiperContent1} />
+    <HomeSwipers swiperContent={swiperContent2} />
     <Estimates />
   </div>
 );

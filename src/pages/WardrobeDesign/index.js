@@ -3,7 +3,7 @@ import cardImg1 from 'assets/Images/KitchenDesign/cardImg1.jpg';
 export const cardList = [
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: 'https://super.homelane.com/Kitchens and Wardrobes/1680689854662cf77d727fda6-HLKT00000817_kitchen-800x600_3-main.jpg',
     type: 'cardImage',
   },
   {
@@ -23,7 +23,7 @@ export const cardList = [
   },
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: 'https://super.homelane.com/Kitchens and Wardrobes/1680689854662cf77d727fda6-HLKT00000817_kitchen-800x600_3-main.jpg',
     type: 'cardImage',
   },
   {
@@ -38,7 +38,7 @@ export const cardList = [
   },
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: 'https://super.homelane.com/Kitchens and Wardrobes/1680689854662cf77d727fda6-HLKT00000817_kitchen-800x600_3-main.jpg',
     type: 'cardImage',
   },
   {

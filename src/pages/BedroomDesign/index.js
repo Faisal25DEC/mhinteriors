@@ -8,7 +8,7 @@ export const cardList = [
   },
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: 'https://super.homelane.com/Nera Bathroom/1632300235527e073fde6423e-HLKT00000748_12-main.jpg',
     type: 'cardImage',
   },
   {

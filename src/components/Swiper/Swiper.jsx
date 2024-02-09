@@ -27,8 +27,8 @@ const CustomSwiper = ({ swiperSlideContent, breakpoints, paginated }) => (
         style={{
           display: 'flex !important',
           alignItems: 'center !important',
-          '--swiper-pagination-color': '#ef4444',
-          '--swiper-pagination-bullet-inactive-color': '#ef4444',
+          '--swiper-pagination-color': '#e76589',
+          '--swiper-pagination-bullet-inactive-color': '#e76589',
           '--swiper-pagination-bullet-inactive-opacity': '1',
           '--swiper-pagination-bullet-width': '9px',
           '--swiper-pagination-bullet-size': '8px',

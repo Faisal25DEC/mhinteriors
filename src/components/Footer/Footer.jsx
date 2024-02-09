@@ -17,7 +17,7 @@ const Footer = () => {
   const [tabIndex2, setTabIndex2] = useState(0);
 
   return (
-    <footer className="flex flex-col gap-[20px]  justify-center pt-[20px] text-white">
+    <footer className="flex flex-col gap-[20px]  justify-center pt-[40px] text-white">
       <div className="flex flex-col items-center gap-[18px]">
         <Logo />
         <div className="flex items-center gap-[14px]">
@@ -28,15 +28,26 @@ const Footer = () => {
           ))}
         </div>
       </div>
-      <div className="bg-bgSecondary py-[15px] pb-[50px]">
-        <p className="w-[90%] m-auto">
+      <div className="bg-bgSecondary py-[45px] pb-[50px]">
+        <h1 className="w-[96%] md:w-[90%] text-[22px] md:text-[28px] font-medium m-auto">
+          We Commit To Perfection!!
+        </h1>
+        <p className="w-[96%] md:w-[90%] m-auto py-[15px] text-[14px] font-light leading-[130%]">
           {' '}
-          loEst elit labore quis veniam et ipsum in. Sint dolor laboris aliquip
+          Lorem elit labore quis veniam et ipsum in. Sint dolor laboris aliquip
           deserunt duis ex. Dolor nostrud elit incididunt excepteur aute nostrud
           eu dolor velit. Elit mollit aliqua occaecat aute veniam ex laborum
-          aliquip anim sit fugiat adipisicing est reprehenderit.{' '}
+          aliquip anim sit fugiat adipisicing est reprehenderit. Lorem elit
+          labore quis veniam et ipsum in. Sint dolor laboris aliquip deserunt
+          duis ex. Dolor nostrud elit incididunt excepteur aute nostrud eu dolor
+          velit. Elit mollit aliqua occaecat aute veniam ex laborum aliquip anim
+          sit fugiat adipisicing est reprehenderit. Lorem elit labore quis
+          veniam et ipsum in. Sint dolor laboris aliquip deserunt duis ex. Dolor
+          nostrud elit incididunt excepteur aute nostrud eu dolor velit. Elit
+          mollit aliqua occaecat aute veniam ex laborum aliquip anim sit fugiat
+          adipisicing est reprehenderit.{' '}
         </p>
-        <div className="w-full bg-bgSecondary py-[20px] px-[20px]">
+        <div className=" bg-bgSecondary py-[20px] w-[96%]  md:w-[90%] m-auto">
           <Tabs
             selectedIndex={tabIndex}
             onSelect={(index) => setTabIndex(index)}
@@ -46,21 +57,21 @@ const Footer = () => {
                 <Tab
                   className={`${
                     tabIndex === idx
-                      ? 'border-b-[1px] border-neutral-800'
+                      ? 'border-b-[1px] border-neutral-100'
                       : 'border-none'
-                  } outline-none font-semibold text-[14px]`}
+                  } outline-none font-semibold text-[14px] cursor-pointer`}
                 >
                   {item.title}
                 </Tab>
               ))}
             </TabList>
-            <div className="py-[15px]">
+            <div className="py-[15px] m-auto">
               {footerTabsItems1.map((item) => (
                 <TabPanel className="flex flex-wrap gap-[10px] ">
                   {item.map((link) => (
                     <Link to={link.path}>
                       <p className="flex items-center gap-[8px] text-white ">
-                        <span className="text-[12px] pt-[5px] font-medium">
+                        <span className="text-[14px] pt-[5px] font-light">
                           {link.title}
                         </span>{' '}
                         <span> |</span>
@@ -72,7 +83,7 @@ const Footer = () => {
             </div>
           </Tabs>
         </div>
-        <div className="w-full bg-bgSecondary py-[20px] px-[20px]">
+        <div className="w-[96%] md:w-[90%] m-auto bg-bgSecondary py-[20px]">
           <Tabs
             selectedIndex={tabIndex2}
             onSelect={(index) => setTabIndex2(index)}
@@ -83,9 +94,9 @@ const Footer = () => {
                   <Tab
                     className={`${
                       tabIndex2 === idx
-                        ? 'border-b-[1px] border-neutral-800'
+                        ? 'border-b-[1px] border-neutral-100'
                         : 'border-none'
-                    } outline-none font-semibold text-[14px]`}
+                    } outline-none font-semibold text-[14px] cursor-pointer`}
                   >
                     {item.title}
                   </Tab>
@@ -99,7 +110,7 @@ const Footer = () => {
                   {item.map((link) => (
                     <Link to={link.path}>
                       <p className="flex items-center gap-[8px] text-white ">
-                        <span className="text-[12px] pt-[5px] font-medium">
+                        <span className="text-[14px] pt-[5px] font-light">
                           {link.title}
                         </span>{' '}
                         <span> |</span>

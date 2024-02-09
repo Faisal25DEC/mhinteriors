@@ -33,171 +33,171 @@ export const footerTabs1 = [
 export const footerTabsItems1 = [
   [
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Mumbai',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Delhi',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Bangalore',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Kolkata',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Chennai',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Hyderabad',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Ahmedabad',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Pune',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Jaipur',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Lucknow',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Kanpur',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Nagpur',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Visakhapatnam',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Indore',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Thane',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Bhopal',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Patna',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Vadodara',
+    },
+  ],
+
+  [
+    {
+      title: 'Wardrobe Designs in Mumbai',
+    },
+    {
+      title: 'Wardrobe Designs in Delhi',
+    },
+    {
+      title: 'Wardrobe Designs in Bangalore',
+    },
+    {
+      title: 'Wardrobe Designs in Kolkata',
+    },
+    {
+      title: 'Wardrobe Designs in Chennai',
+    },
+    {
+      title: 'Wardrobe Designs in Hyderabad',
+    },
+    {
+      title: 'Wardrobe Designs in Ahmedabad',
+    },
+    {
+      title: 'Wardrobe Designs in Pune',
+    },
+    {
+      title: 'Wardrobe Designs in Jaipur',
+    },
+    {
+      title: 'Wardrobe Designs in Lucknow',
+    },
+    {
+      title: 'Wardrobe Designs in Kanpur',
+    },
+    {
+      title: 'Wardrobe Designs in Nagpur',
+    },
+    {
+      title: 'Wardrobe Designs in Visakhapatnam',
+    },
+    {
+      title: 'Wardrobe Designs in Indore',
+    },
+    {
+      title: 'Wardrobe Designs in Thane',
+    },
+    {
+      title: 'Wardrobe Designs in Bhopal',
+    },
+    {
+      title: 'Wardrobe Designs in Patna',
+    },
+    {
+      title: 'Wardrobe Designs in Vadodara',
     },
   ],
   [
     {
-      title: 'Kitchen Designs',
-      path: '/design/kitchen',
+      title: 'Interior Design in Mumbai',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Delhi',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Bangalore',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Kolkata',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Chennai',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Hyderabad',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Ahmedabad',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Pune',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Jaipur',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Lucknow',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Kanpur',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Nagpur',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Visakhapatnam',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Indore',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Thane',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Bhopal',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Patna',
     },
     {
-      title: 'Link3',
-    },
-  ],
-  [
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
+      title: 'Interior Design in Vadodara',
     },
   ],
 ];
@@ -216,170 +216,171 @@ export const footerTabs2 = [
 export const footerTabsItems2 = [
   [
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Mumbai',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Delhi',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Bangalore',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Kolkata',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Chennai',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Hyderabad',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Ahmedabad',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Pune',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Jaipur',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Lucknow',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Kanpur',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Nagpur',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Visakhapatnam',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Indore',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Thane',
     },
     {
-      title: 'Link1',
+      title: 'Modular Kitchen in Bhopal',
     },
     {
-      title: 'Link2',
+      title: 'Modular Kitchen in Patna',
     },
     {
-      title: 'Link3',
+      title: 'Modular Kitchen in Vadodara',
+    },
+  ],
+
+  [
+    {
+      title: 'Wardrobe Designs in Mumbai',
+    },
+    {
+      title: 'Wardrobe Designs in Delhi',
+    },
+    {
+      title: 'Wardrobe Designs in Bangalore',
+    },
+    {
+      title: 'Wardrobe Designs in Kolkata',
+    },
+    {
+      title: 'Wardrobe Designs in Chennai',
+    },
+    {
+      title: 'Wardrobe Designs in Hyderabad',
+    },
+    {
+      title: 'Wardrobe Designs in Ahmedabad',
+    },
+    {
+      title: 'Wardrobe Designs in Pune',
+    },
+    {
+      title: 'Wardrobe Designs in Jaipur',
+    },
+    {
+      title: 'Wardrobe Designs in Lucknow',
+    },
+    {
+      title: 'Wardrobe Designs in Kanpur',
+    },
+    {
+      title: 'Wardrobe Designs in Nagpur',
+    },
+    {
+      title: 'Wardrobe Designs in Visakhapatnam',
+    },
+    {
+      title: 'Wardrobe Designs in Indore',
+    },
+    {
+      title: 'Wardrobe Designs in Thane',
+    },
+    {
+      title: 'Wardrobe Designs in Bhopal',
+    },
+    {
+      title: 'Wardrobe Designs in Patna',
+    },
+    {
+      title: 'Wardrobe Designs in Vadodara',
     },
   ],
   [
     {
-      title: 'Link2',
+      title: 'Interior Design in Mumbai',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Delhi',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Bangalore',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Kolkata',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Chennai',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Hyderabad',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Ahmedabad',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Pune',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Jaipur',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Lucknow',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Kanpur',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Nagpur',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Visakhapatnam',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Indore',
     },
     {
-      title: 'Link3',
+      title: 'Interior Design in Thane',
     },
     {
-      title: 'Link1',
+      title: 'Interior Design in Bhopal',
     },
     {
-      title: 'Link2',
+      title: 'Interior Design in Patna',
     },
     {
-      title: 'Link3',
-    },
-  ],
-  [
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
-    },
-    {
-      title: 'Link1',
-    },
-    {
-      title: 'Link2',
-    },
-    {
-      title: 'Link3',
+      title: 'Interior Design in Vadodara',
     },
   ],
 ];

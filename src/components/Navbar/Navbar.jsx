@@ -98,25 +98,27 @@ const Navbar = () => {
       </div>
       <div className="bottom-0 md:hidden h-[60px] flex items-center justify-center bg-white fixed z-[9999999]  gap-[20px]  w-full m-auto">
         <div className="flex items-end justify-center gap-[30px] w-[95%] ">
-          <div className="flex flex-col items-center gap-[0px]">
-            <Icon
-              className="w-[35px] h-[25px]"
-              icon="material-symbols-light:home"
-              style={{ color: 'grey' }}
-            />
-            <p className="text-[13px] font-medium">Home</p>
-          </div>
-          <div className="flex flex-col items-center gap-[-5px]">
-            {' '}
-            <Icon
-              className="w-[35px] h-[25px]"
-              icon="humbleicons:bulb"
-              style={{ color: 'grey' }}
-            />
-            <Link to="/design">
+          <Link to="/">
+            <div className="flex flex-col items-center gap-[0px]">
+              <Icon
+                className="w-[35px] h-[25px]"
+                icon="material-symbols-light:home"
+                style={{ color: 'grey' }}
+              />
+              <p className="text-[13px] font-medium">Home</p>
+            </div>
+          </Link>
+          <Link to="/design">
+            <div className="flex flex-col items-center gap-[-5px]">
+              {' '}
+              <Icon
+                className="w-[35px] h-[25px]"
+                icon="humbleicons:bulb"
+                style={{ color: 'grey' }}
+              />
               <p className="text-[13px] font-medium">Design</p>
-            </Link>
-          </div>
+            </div>
+          </Link>
           <div className="flex flex-col items-center gap-[-5px]">
             {' '}
             <div className="bg-primaryC w-[55px] h-[55px] rounded-full absolute top-[-25px] left-[50%] translate-x-[-50%]" />

@@ -8,8 +8,8 @@ export const navRightLinks = [
     link: '/design/wardrobe',
   },
   {
-    title: 'Kitchen Designs',
-    link: '/design/kitchen',
+    title: 'Bedroom Designs',
+    link: '/design/bedroom',
   },
   {
     title: 'Wardrobe Designs',
