@@ -55,7 +55,9 @@ const Navbar = () => {
             <button onClick={() => setShowSidebar(true)}>
               <Icon icon="ci:hamburger-md" className="w-8 h-6 md:hidden" />
             </button>{' '}
-            <Logo w="140px" />
+            <Link to="/">
+              <Logo w="140px" />
+            </Link>
           </div>
           <motion.div
             variants={sidebarVariants}
