@@ -9,7 +9,7 @@ import { Icon } from '@iconify/react';
 import Support5 from 'assets/Icons/ContactUs/Support5';
 
 const ContactUs = () => (
-  <div className="mt-[70px] flex flex-col gap-[20px] pt-[50px]">
+  <div className="mt-[70px] flex flex-col-reverse gap-[20px] pt-[50px]">
     {/* <h1 className="text-center text-[52px] font-semibold py-[20px]">
       Contact Us
     </h1> */}
