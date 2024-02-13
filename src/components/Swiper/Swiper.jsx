@@ -11,16 +11,12 @@ import 'swiper/css';
 import 'swiper/css/bundle';
 import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
+import PrevButton from 'assets/Icons/Global/PrevButton';
+import NextButton from 'assets/Icons/Global/NextButton';
 
 const CustomSwiper = ({ swiperSlideContent, breakpoints, paginated }) => (
-  <div className="inventory-wrapper" pt="100px" pb="50px">
-    <div
-      id=""
-      w={{ base: '97.5%', sm: '75%', md: '87.5%' }}
-      m="auto"
-      className="main-wrap"
-      pt="50px"
-    >
+  <div className="inventory-wrapper h-full">
+    <div id="" className="relative h-full">
       <Swiper
         className="flex items-center"
         id="testimonials"
@@ -34,15 +30,26 @@ const CustomSwiper = ({ swiperSlideContent, breakpoints, paginated }) => (
           '--swiper-pagination-bullet-size': '8px',
           '--swiper-pagination-bullet-horizontal-gap': '2px',
         }}
+        loop
         modules={[Navigation, Pagination, Scrollbar, A11y, EffectFade]}
+        navigation={{
+          nextEl: '.arrow-right',
+          prevEl: '.arrow-left',
+        }}
         autoplay={{
           delay: 5000,
           disableOnInteraction: true,
         }}
-        pagination={{ clickable: paginated === true }}
+        pagination={paginated && { clickable: paginated }}
         breakpoints={breakpoints}
       >
         {swiperSlideContent}
+        <button className="arrow-left absolute  top-[50%] translate-y-[-50%] left-[5px] z-[999999999]">
+          <PrevButton />
+        </button>
+        <button className="arrow-right absolute top-[50%] translate-y-[-50%] right-[5px] z-[999999999]">
+          <NextButton />
+        </button>
       </Swiper>
     </div>
   </div>

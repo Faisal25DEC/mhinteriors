@@ -1,14 +1,17 @@
 import Input from 'components/Input/Input';
 import React from 'react';
 
-const DesignerForm = () => {
+const DesignerForm = ({ w }) => {
   const c = 12;
   return (
-    <section className="block md:hidden mt-[20px] mb-[20px]">
+    <section
+      className="block md:hidden mt-[20px] mb-[20px]"
+      style={{ width: w || 'auto' }}
+    >
       <h1 className="pl-[20px] text-[25px] font-semibold text-neutral-700">
         Consult a Designer
       </h1>
-      <form className="flex flex-col gap-[12px]">
+      <form className="flex flex-col gap-[12px]" style={{ width: w || 'auto' }}>
         <div className="flex flex-col gap-[12px]  w-[90%] m-auto">
           <Input placeholder="Write your name" />
           <Input placeholder="Write your email" type="email" />

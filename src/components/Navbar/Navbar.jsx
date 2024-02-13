@@ -72,7 +72,9 @@ const Navbar = () => {
                   className="h-[35px] w-[25px]"
                 />
               </div>
-              <h1 className="font-bold text-[28px]">LOGO</h1>
+              <h1 className="font-bold text-[28px]">
+                <Logo w="120px" />
+              </h1>
             </div>
             <div className="pl-[30px] py-[20px] flex flex-col mt-[10px] gap-[20px] text-neutral-800 font-medium">
               {sidebarLinks1.map((item) => (
@@ -99,7 +101,7 @@ const Navbar = () => {
         </nav>
       </div>
       <div className="bottom-0 md:hidden h-[60px] flex items-center justify-center bg-white fixed z-[9999999]  gap-[20px]  w-full m-auto">
-        <div className="flex items-end justify-center gap-[30px] w-[95%] ">
+        <div className="flex overflow-x-scroll overflow-y-hidden items-end justify-center gap-[30px] w-[100%] pl-[40px] m-auto">
           <Link to="/">
             <div className="flex flex-col items-center gap-[0px]">
               <Icon
@@ -118,14 +120,51 @@ const Navbar = () => {
                 icon="humbleicons:bulb"
                 style={{ color: 'grey' }}
               />
-              <p className="text-[13px] font-medium">Design</p>
+              <p className="text-[13px] text-center font-medium">
+                Modular Design
+              </p>
             </div>
           </Link>
-          <div className="flex flex-col items-center gap-[-5px]">
-            {' '}
-            <div className="bg-primaryC w-[55px] h-[55px] rounded-full absolute top-[-25px] left-[50%] translate-x-[-50%]" />
-            <p className="text-[13px] font-medium">Let&apos; Begin</p>
-          </div>
+          <Link to="/design/kitchen">
+            <div className="flex flex-col items-center gap-[-5px]">
+              {' '}
+              <Icon
+                className="w-[35px] h-[25px]"
+                icon="material-symbols-light:kitchen-outline"
+                style={{ color: 'grey' }}
+              />
+              <p className="text-[13px] font-medium text-center">
+                Kitchen Designs
+              </p>
+            </div>
+          </Link>
+          <Link to="/design/wardrobe">
+            <div className="flex flex-col items-center gap-[-5px]">
+              {' '}
+              <Icon
+                className="w-[35px] h-[25px]"
+                icon="mdi:wardrobe"
+                style={{ color: 'grey' }}
+              />
+              <p className="text-[13px] font-medium text-center">
+                Wardrobe Designs
+              </p>
+            </div>
+          </Link>
+          <Link to="/design/bedroom">
+            <div className="flex flex-col items-center gap-[-5px]">
+              {' '}
+              <Icon
+                className="w-[35px] h-[25px]"
+                icon="mdi:bedroom"
+                style={{ color: 'grey' }}
+              />
+              <p className="text-[13px] font-medium text-center">
+                Bedroom Designs
+              </p>
+            </div>
+          </Link>
+
           <div className="flex flex-col items-center gap-[2px]">
             {' '}
             <Icon
@@ -133,7 +172,7 @@ const Navbar = () => {
               icon="fa:book"
               style={{ color: 'grey' }}
             />
-            <p className="text-[13px] font-medium">Magazine</p>
+            <p className="text-[13px] font-medium text-center">Visit Us</p>
           </div>
           <div className="">
             <button onClick={() => setShowSidebar((prev) => !prev)}>

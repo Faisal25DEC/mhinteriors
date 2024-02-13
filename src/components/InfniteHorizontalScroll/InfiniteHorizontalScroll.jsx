@@ -1,4 +1,3 @@
-import WCU1 from 'assets/Icons/Home/WhyChooseUs/WCU1';
 import React, { useState, useEffect, useRef } from 'react';
 // Simulated API call
 const fetchItems = () =>
@@ -9,7 +8,7 @@ const fetchItems = () =>
     }, 1000);
   });
 
-const InfiniteHorizontalScroll = () => {
+const InfiniteHorizontalScroll = ({ children, w, delay = 0 }) => {
   const containerRef = useRef(null);
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -25,6 +24,7 @@ const InfiniteHorizontalScroll = () => {
   };
 
   const handleScroll = () => {
+    console.log('scroll');
     const container = containerRef.current;
     if (
       container.scrollWidth - container.clientWidth - container.scrollLeft <
@@ -66,7 +66,7 @@ const InfiniteHorizontalScroll = () => {
       className="hide-scrollbar"
       ref={containerRef}
       style={{
-        width: '90%',
+        width: w || '90%',
         margin: 'auto',
         overflowX: 'auto',
         whiteSpace: 'nowrap',
@@ -77,7 +77,7 @@ const InfiniteHorizontalScroll = () => {
     >
       {items.map((item) => (
         <div key={item} className="inline-block gap-[5px] items-center">
-          <WCU1 />
+          {children}
         </div>
       ))}
     </div>

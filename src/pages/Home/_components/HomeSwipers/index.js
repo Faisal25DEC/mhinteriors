@@ -7,13 +7,13 @@ export const breakpoints = {
   },
 
   1024: {
-    slidesPerView: 3.4,
+    slidesPerView: 3,
     slidesPerGroup: 1,
     delay: 1000,
     spaceBetween: 20,
   },
   1224: {
-    slidesPerView: 5,
+    slidesPerView: 4,
     slidesPerGroup: 1,
     delay: 1000,
     spaceBetween: 20,

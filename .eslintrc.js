@@ -15,6 +15,8 @@ module.exports = {
   },
   rules: {
     // 'import/prefer-default-export': ['off', { target: 'single' }]
+    'jsx-a11y/iframe-has-title': 'off',
+    'jsx-a11y/no-noninteractive-element-interactions': 'off',
     'react/jsx-indent': 'off',
     'jsx-a11y/mouse-events-have-key-events': 'off',
     'linebreak-style': 0,

@@ -5,6 +5,12 @@ module.exports = {
   content: ['./src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      customUtilities: {
+        'overflow-y-hidden-important': {
+          property: 'overflow-y',
+          value: 'hidden !important',
+        },
+      },
       colors: {
         primaryC: '#e76589',
         secondaryC: '#A94438',

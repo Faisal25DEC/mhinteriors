@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { breakpoints } from '.';
 
-const HomeSwipers = ({ swiperContent }) => {
+const HomeSwipers = ({ swiperContent, title }) => {
   const [showTitle, setShowTitle] = useState(null);
   const textVariants = {
     initial: {
@@ -20,17 +20,20 @@ const HomeSwipers = ({ swiperContent }) => {
       },
     },
   };
+  const constVar = 12;
+  let letVar = 12;
+  letVar = 13;
   return (
-    <div className="w-[90%] m-auto py-[20px] flex flex-col gap-[10px]">
-      <div className="flex justify-between items-center w-[98%] m-auto">
-        <h1 className="text-[20px] font-semibold">Title</h1>
+    <div className="w-[90%] m-auto py-[20px] flex flex-col gap-[20px]">
+      <div className="flex justify-between items-center w-[100%] m-auto">
+        <h1 className="text-[20px] font-semibold">{title}</h1>
         <p className="text-red-500 text-[14px] text-underline">See All</p>
       </div>
       <CustomSwiper
         breakpoints={breakpoints}
         swiperSlideContent={swiperContent.map((item, index) => (
-          <SwiperSlide style={{ minHeight: '300px' }}>
-            <div className="overflow-hidden rounded-md shadow-1 h-[250px] object-cover">
+          <SwiperSlide style={{ minHeight: '400px' }}>
+            <div className="overflow-hidden rounded-md shadow-1 h-[350px] object-cover">
               <div
                 className="w-full h-full relative"
                 onMouseOver={() => setShowTitle(index)}

@@ -1,26 +1,26 @@
 export const sidebarLinks1 = [
   {
-    title: 'title',
+    title: 'Modular Designs',
   },
   {
-    title: 'title',
+    title: 'Kitchen Designs',
   },
   {
-    title: 'title',
+    title: 'Wardrboe Designs',
   },
   {
-    title: 'title',
+    title: 'Bedroom Designs',
   },
   {
-    title: 'title',
+    title: 'Modular Designs',
   },
   {
-    title: 'title',
+    title: 'Kitchen Designs',
   },
   {
-    title: 'title',
+    title: 'Wardrboe Designs',
   },
   {
-    title: 'title',
+    title: 'Bedroom Designs',
   },
 ];

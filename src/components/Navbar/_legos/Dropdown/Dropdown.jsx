@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { dropdownLinks, dropdownVariants } from '.';
 
 const Dropdown = () => {
-  const [showDropdown, setShowDropdown] = useState(false);
+  const [showDropdown, setShowDropdown] = useState(null);
 
   return (
     <div className="relative min-w-[105px] md:hidden">
@@ -16,9 +16,9 @@ const Dropdown = () => {
       </button>
 
       <motion.div
-        className={`${
-          !showDropdown ? 'nav-items-shrink' : 'nav-items'
-        } nav-items scale-0 absolute z-[9999999] top-[120%] right-[-10%] translate-x-[50%] w-[max-content] bg-white`}
+        className={`${showDropdown === false && 'nav-items-shrink'} ${
+          showDropdown === true && 'nav-items'
+        }  scale-0 absolute z-[9999999] top-[120%] right-[-10%] translate-x-[50%] w-[max-content] bg-white`}
       >
         {dropdownLinks.map((item) => (
           <div className="py-[10px] px-[10px] border-b-[1px] border-neutral-200">

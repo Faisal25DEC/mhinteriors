@@ -3,6 +3,7 @@ import InfiniteHorizontalScroll from 'components/InfniteHorizontalScroll/Infinit
 import CustomSwiper from 'components/Swiper/Swiper';
 import { SwiperSlide } from 'swiper/react';
 import Footer from 'components/Footer/Footer';
+import WCU1 from 'assets/Icons/Home/WhyChooseUs/WCU1';
 import Hero from './_components/Hero/Hero';
 import DesignerForm from './_components/DesignerForm/DesignerForm';
 import HomeSwipers from './_components/HomeSwipers/HomeSwipers';
@@ -15,13 +16,18 @@ const Home = () => (
     <DesignerForm />
     <div className="flex flex-col gap-[5px] pt-[20px]">
       <h1 className="text-center font-medium text-[18px]">Why Choose Us</h1>
-      <InfiniteHorizontalScroll />
+      <InfiniteHorizontalScroll>
+        <WCU1 />
+      </InfiniteHorizontalScroll>
     </div>
 
-    <HomeSwipers swiperContent={swiperContent1} />
-    <HomeSwipers swiperContent={swiperContent2} />
-    <HomeSwipers swiperContent={swiperContent1} />
-    <HomeSwipers swiperContent={swiperContent2} />
+    <HomeSwipers swiperContent={swiperContent1} title="End-to-End Offerings" />
+    <HomeSwipers
+      swiperContent={swiperContent2}
+      title="Modular Kitchen Designs"
+    />
+    <HomeSwipers swiperContent={swiperContent1} title="Wardrobe Designs" />
+    <HomeSwipers swiperContent={swiperContent2} title="Living Room Designs" />
     <Estimates />
   </div>
 );
