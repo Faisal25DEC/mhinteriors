@@ -4,11 +4,13 @@ import CustomSwiper from 'components/Swiper/Swiper';
 import { SwiperSlide } from 'swiper/react';
 import Footer from 'components/Footer/Footer';
 import WCU1 from 'assets/Icons/Home/WhyChooseUs/WCU1';
+import { ourPartners } from 'pages/Design';
 import Hero from './_components/Hero/Hero';
 import DesignerForm from './_components/DesignerForm/DesignerForm';
 import HomeSwipers from './_components/HomeSwipers/HomeSwipers';
 import Estimates from './_components/Estimates/Estimates';
 import { swiperContent1, swiperContent2 } from '.';
+import DesignSession from './_components/DesignSession/DesignSession';
 
 const Home = () => (
   <div className="w-full mt-[68px]">
@@ -21,7 +23,11 @@ const Home = () => (
       </InfiniteHorizontalScroll>
     </div>
 
-    <HomeSwipers swiperContent={swiperContent1} title="End-to-End Offerings" />
+    <HomeSwipers
+      paginated
+      swiperContent={swiperContent1}
+      title="End-to-End Offerings"
+    />
     <HomeSwipers
       swiperContent={swiperContent2}
       title="Modular Kitchen Designs"
@@ -29,6 +35,47 @@ const Home = () => (
     <HomeSwipers swiperContent={swiperContent1} title="Wardrobe Designs" />
     <HomeSwipers swiperContent={swiperContent2} title="Living Room Designs" />
     <Estimates />
+    <div className="w-[95%] md:w-[90%]  m-auto py-[40px] md:py-[80px] flex flex-col gap-[5px]">
+      <h1 className="text-center text-[24px] text-neutral-700 font-medium">
+        Our Partners
+      </h1>
+      <CustomSwiper
+        paginated
+        swiperSlideContent={ourPartners.map((item) => (
+          <SwiperSlide>
+            <div>
+              <img
+                src={item.img}
+                alt={`partner-${item.img}`}
+                className=" w-[100px] md:w-[175px] hover:grayscale-0 object-contain transition-all duration-200 ease-in"
+              />
+            </div>
+          </SwiperSlide>
+        ))}
+        breakpoints={{
+          0: {
+            slidesPerView: 2.5,
+            slidesPerGroup: 1,
+            delay: 1000,
+            spaceBetween: 10,
+          },
+
+          1024: {
+            slidesPerView: 3,
+            slidesPerGroup: 1,
+            delay: 1000,
+            spaceBetween: 20,
+          },
+          1224: {
+            slidesPerView: 6,
+            slidesPerGroup: 1,
+            delay: 1000,
+            spaceBetween: 20,
+          },
+        }}
+      />
+    </div>
+    <DesignSession />
   </div>
 );
 

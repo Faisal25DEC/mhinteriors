@@ -14,7 +14,12 @@ import 'swiper/css/scrollbar';
 import PrevButton from 'assets/Icons/Global/PrevButton';
 import NextButton from 'assets/Icons/Global/NextButton';
 
-const CustomSwiper = ({ swiperSlideContent, breakpoints, paginated }) => (
+const CustomSwiper = ({
+  showButton,
+  swiperSlideContent,
+  breakpoints,
+  paginated,
+}) => (
   <div className="inventory-wrapper h-full">
     <div id="" className="relative h-full">
       <Swiper
@@ -40,16 +45,21 @@ const CustomSwiper = ({ swiperSlideContent, breakpoints, paginated }) => (
           delay: 5000,
           disableOnInteraction: true,
         }}
-        pagination={paginated && { clickable: paginated }}
+        pagination={paginated && { clickable: true }}
         breakpoints={breakpoints}
       >
         {swiperSlideContent}
-        <button className="arrow-left absolute  top-[50%] translate-y-[-50%] left-[5px] z-[999999999]">
-          <PrevButton />
-        </button>
-        <button className="arrow-right absolute top-[50%] translate-y-[-50%] right-[5px] z-[999999999]">
-          <NextButton />
-        </button>
+        {showButton && (
+          <>
+            {' '}
+            <button className="arrow-left absolute  top-[50%] translate-y-[-50%] left-[5px] z-[999999999]">
+              <PrevButton />
+            </button>
+            <button className="arrow-right absolute top-[50%] translate-y-[-50%] right-[5px] z-[999999999]">
+              <NextButton />
+            </button>
+          </>
+        )}
       </Swiper>
     </div>
   </div>

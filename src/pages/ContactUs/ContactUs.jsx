@@ -13,11 +13,14 @@ const ContactUs = () => (
     </h1> */}
     <div className="w-[90%] m-auto rounded-[25px] overflow-hidden shadow-2">
       <div style={{ width: '100%' }}>
-        <div style={{ width: '100%' }}>
+        <div
+          style={{ width: '100%', height: '500px' }}
+          className="flex justify-between"
+        >
           <iframe
             className="gmap_iframe"
             width="100%"
-            height="500"
+            height="100%"
             frameBorder="0"
             scrolling="no"
             marginHeight="0"
@@ -25,33 +28,17 @@ const ContactUs = () => (
             mapType="sattelite"
             src="https://www.google.com/maps/embed/v1/search?q=delhi&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
           />
+          <div className="hidden md:block md:w-[40%] w-full md:mt-[0] shadow-2 bg-white">
+            <DesignerFormDesktop />
+            <div className="w-[100%]">
+              <DesignerForm w="100%" />
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <div className="flex flex-col md:flex-row gap-[180px] bg-[#f7f7f9] items-start w-full md:w-[90%] m-auto py-[100px] px-[20px] md:mt-[100px]">
-      <div className="md:w-[50%] min-h-[max-content]  relative">
-        <img
-          className="ctaForm_top__3QpDU"
-          src="https://super.homelane.com/designGallery/Group+18118-1657398520167efde70a1bbca_stage.svg"
-          width="100%"
-          height="100%"
-          alt="topsvgs"
-        />
-        <img
-          src="https://super.homelane.com/designGallery/Group+(1)-1657398520167b03a5f6716be_stage.svg"
-          className="absolute left-[50%] translate-x-[-50%] top-[42.5%] max-h-[500px]"
-          alt=""
-        />
-        <img
-          className="absolute left-[50%] translate-x-[-50%] top-[42.5%] max-h-[500px]"
-          src="https://super.homelane.com/designGallery/text-1657398520167c31075b86af0_stage.svg"
-          width="100%"
-          height="100%"
-          alt=""
-        />
-      </div>
-      <div className="md:w-[30%] w-full mt-[55%] md:mt-[0] shadow-2 bg-white">
-        <DesignerFormDesktop />
+    <div className="md:hidden flex flex-col md:flex-row gap-[180px] bg-white items-start w-full md:w-[90%] m-auto py-[10px] px-[20px] md:mt-[100px]">
+      <div className="md:w-[40%] w-full  md:mt-[0] shadow-2 bg-white">
         <div className="w-[100%]">
           <DesignerForm w="100%" />
         </div>

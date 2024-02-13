@@ -19,7 +19,7 @@ const Hero = () => {
             New
           </button>
         </button>
-        <div className="absolute w-[25%] top-[10%] right-[5.5%] z-[99999999]">
+        <div className="absolute w-[25%] top-[10%] right-[5.5%] shadow-2 z-[99999999]">
           <DesignerFormDesktop />
         </div>
       </div>

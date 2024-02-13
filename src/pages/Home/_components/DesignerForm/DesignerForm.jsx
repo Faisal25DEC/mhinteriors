@@ -8,15 +8,23 @@ const DesignerForm = ({ w }) => {
       className="block md:hidden mt-[20px] mb-[20px]"
       style={{ width: w || 'auto' }}
     >
-      <h1 className="pl-[20px] text-[25px] font-semibold text-neutral-700">
+      <h1 className="pl-[20px] py-[12px] text-[25px] font-semibold text-neutral-700">
         Consult a Designer
       </h1>
       <form className="flex flex-col gap-[12px]" style={{ width: w || 'auto' }}>
         <div className="flex flex-col gap-[12px]  w-[90%] m-auto">
-          <Input placeholder="Write your name" />
-          <Input placeholder="Write your email" type="email" />
-          <Input placeholder="Write your phone number" type="number" />
-          <Input placeholder="Write your adress pincode" type="number" />
+          <Input placeholder="Write your name" size="md" />
+          <Input placeholder="Write your email" type="email" size="md" />
+          <Input
+            placeholder="Write your phone number"
+            type="number"
+            size="md"
+          />
+          <Input
+            placeholder="Write your adress pincode"
+            type="number"
+            size="md"
+          />
           <button
             type="submit"
             className="flex justify-center gap-[10px] bottom-[20px] rounded-[10px] shadow-1 py-2 px-4 mt-[12px] bg-bgPrimary text-white"

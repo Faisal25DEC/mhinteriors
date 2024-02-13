@@ -44,7 +44,7 @@ const BodyContent = ({ idx, cardList, onClose }) => {
             ))}
           />
         </div>
-        <div className="py-[10px] px-[30px] max-w-[600px] md:py-[20px]  md:pl-[30px] md:pr-[80px] md:overflow-y-scroll  flex flex-col gap-[20px]">
+        <div className="py-[10px] px-[10px] max-w-[600px] md:py-[20px]  md:pl-[30px] md:pr-[80px] md:overflow-y-scroll  flex flex-col gap-[20px]">
           <h1 className="text-[24px] px-[10px] font-semibold">
             {currentCard?.details.title}
           </h1>

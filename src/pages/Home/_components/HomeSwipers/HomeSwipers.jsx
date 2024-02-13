@@ -30,6 +30,8 @@ const HomeSwipers = ({ swiperContent, title }) => {
         <p className="text-red-500 text-[14px] text-underline">See All</p>
       </div>
       <CustomSwiper
+        showButton={false}
+        paginated
         breakpoints={breakpoints}
         swiperSlideContent={swiperContent.map((item, index) => (
           <SwiperSlide style={{ minHeight: '400px' }}>

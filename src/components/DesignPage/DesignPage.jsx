@@ -8,6 +8,7 @@ import CardModal from './_legos/CardModal/CardModal';
 const DesignPage = ({ cardList, heading, BannerImage, BannerDesktop }) => {
   const { isOpen, onOpen, onClose } = useCardModal();
   const [idx, setIdx] = useState(null);
+
   return (
     <>
       <div className="mt-[65px]">
@@ -25,17 +26,17 @@ const DesignPage = ({ cardList, heading, BannerImage, BannerDesktop }) => {
           <div className="absolute bottom-[25px] left-[25px] text-white text-[25px] font-bold">
             <h1>{heading}</h1>
           </div>
-          <div className="absolute w-[25%] bottom-[-50%] right-[2%] hidden md:block">
+          <div className="absolute w-[25%] top-[0%] shadow-2 right-[2%] hidden md:block">
             <DesignerFormDesktop />
           </div>
         </div>
       </div>
       <div className="flex flex-col gap-[20px] pt-[25px] md:pt-[120px]">
         <h1 className="font-semibold text-[24px] text-center">Our Projects</h1>
-        <div className="w-[95%] md:w-[80%] m-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-[30px] pt-[20px]">
+        <div className="w-full md:w-[80%] m-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-[30px] pt-[20px]">
           {cardList.map((item, index) =>
             item.type === 'cardImage' ? (
-              <div className="h-[330px] flex overflow-hidden flex-col w-full gap-[10px] bg-white rounded-[20px] shadow-1">
+              <div className="h-[330px] flex overflow-hidden flex-col w-full gap-[10px] bg-white md:rounded-[20px] shadow-2">
                 <div className="w-full h-[250px]">
                   <img
                     onClick={() => {
