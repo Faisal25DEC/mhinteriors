@@ -5,6 +5,8 @@ import Support4 from 'assets/Icons/ContactUs/Support4';
 import DesignerForm from 'pages/Home/_components/DesignerForm/DesignerForm';
 import DesignerFormDesktop from 'pages/Home/_components/DesignerFormDesktop/DesignerFormDesktop';
 import React from 'react';
+import { Icon } from '@iconify/react';
+import Support5 from 'assets/Icons/ContactUs/Support5';
 
 const ContactUs = () => (
   <div className="mt-[70px] flex flex-col gap-[20px] pt-[50px]">
@@ -57,13 +59,20 @@ const ContactUs = () => (
           </button>
         </div>
         <div className="md:w-[25%] flex items-center flex-col md:border-r-[1px] border-neutral-300 px-[10px] gap-[15px]">
-          <Support2 />
-          <p className="text-center font-semibold text-[20px] leading-[120%] text-neutral-500">
-            Check frequently asked questions
+          <Icon
+            icon="ph:address-book-thin"
+            width="68"
+            height="68"
+            style={{ color: ' #e76589' }}
+          />
+          <h2 className="font-semibold text-[18px] text-center">Visit us</h2>
+          <p className="text-center">For service requests or complaints</p>
+          <p className="text-center">
+            Vist at:{' '}
+            <span className="text-primaryC">
+              Elit excepteur non et non esse sint ad.
+            </span>
           </p>
-          <button className="py-[5px] bg-primaryC px-[15px] rounded-[8px] text-white text-[16px] font-medium">
-            Check FAQ
-          </button>
         </div>
         <div className="md:w-[25%] flex items-center flex-col md:border-r-[1px] border-neutral-300 px-[10px] gap-[10px]">
           <Support3 />

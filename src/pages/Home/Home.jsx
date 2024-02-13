@@ -5,6 +5,7 @@ import { SwiperSlide } from 'swiper/react';
 import Footer from 'components/Footer/Footer';
 import WCU1 from 'assets/Icons/Home/WhyChooseUs/WCU1';
 import { ourPartners } from 'pages/Design';
+import ContactUs from 'pages/ContactUs/ContactUs';
 import Hero from './_components/Hero/Hero';
 import DesignerForm from './_components/DesignerForm/DesignerForm';
 import HomeSwipers from './_components/HomeSwipers/HomeSwipers';
@@ -22,7 +23,6 @@ const Home = () => (
         <WCU1 />
       </InfiniteHorizontalScroll>
     </div>
-
     <HomeSwipers
       paginated
       swiperContent={swiperContent1}
@@ -76,6 +76,7 @@ const Home = () => (
       />
     </div>
     <DesignSession />
+    <ContactUs />
   </div>
 );
 
