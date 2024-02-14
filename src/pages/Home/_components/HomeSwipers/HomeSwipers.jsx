@@ -2,9 +2,19 @@ import CustomSwiper from 'components/Swiper/Swiper';
 import { SwiperSlide } from 'swiper/react';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import useCardModal from 'hooks/useCardModal';
+import CardModal from 'components/DesignPage/_legos/CardModal/CardModal';
 import { breakpoints } from '.';
 
 const HomeSwipers = ({ swiperContent, title }) => {
+  const [isOpen, setIsOpen] = useState(false);
+  const onOpen = () => {
+    setIsOpen(true);
+  };
+  const onClose = () => {
+    setIsOpen(false);
+  };
+  const [idx, setIdx] = useState(null);
   const [showTitle, setShowTitle] = useState(null);
   const textVariants = {
     initial: {
@@ -42,9 +52,13 @@ const HomeSwipers = ({ swiperContent, title }) => {
                 onMouseLeave={() => setShowTitle(null)}
               >
                 <img
+                  onClick={() => {
+                    setIdx(index);
+                    onOpen();
+                  }}
                   src={item.img}
                   alt={`swiper-img-${item.img}`}
-                  className="h-full w-full object-cover"
+                  className="h-full hover:scale-[1.1] transition-all duration-300 cursor-pointer ease-in w-full object-cover"
                 />
                 {showTitle === index && (
                   <motion.p
@@ -60,6 +74,13 @@ const HomeSwipers = ({ swiperContent, title }) => {
             </div>
           </SwiperSlide>
         ))}
+      />
+      <CardModal
+        isOpen={isOpen}
+        onOpen={onOpen}
+        onClose={onClose}
+        cardList={swiperContent}
+        idx={idx}
       />
     </div>
   );

@@ -214,3 +214,18 @@ code {
     overflow-x: unset !important;
   }
 }
+
+.text-gradient {
+  /** TEXT GRADIENT */
+  color: #d65685;
+  background-image: -webkit-linear-gradient(
+    45deg,
+    #d65685 45%,
+    #b066b0 100%,
+    #f481fc 43%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  text-fill-color: transparent;
+  -webkit-text-fill-color: transparent;
+}

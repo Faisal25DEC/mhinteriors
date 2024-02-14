@@ -1,4 +1,6 @@
 import cardImg1 from 'assets/Images/KitchenDesign/cardImg1.jpg';
+import cardImg2 from 'assets/Images/KitchenDesign/cardImg2.webp';
+import cardImg3 from 'assets/Images/KitchenDesign/cardImg3.webp';
 
 export const cardList = [
   {
@@ -8,8 +10,8 @@ export const cardList = [
     details: {
       title: 'Card title',
       images: [
-        cardImg1,
-        cardImg1,
+        cardImg3,
+        cardImg2,
         'https://super.homelane.com/Kitchens and Wardrobes/1680591635736e20b57ed5dbe-HLKT00000781_Resized-800x600_6-main.jpg',
       ],
       size: '6 sq. ft',
@@ -17,11 +19,11 @@ export const cardList = [
   },
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: cardImg2,
     type: 'cardImage',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg2, cardImg1, cardImg3],
       size: '4 sq. ft',
     },
   },
@@ -31,7 +33,7 @@ export const cardList = [
     type: 'cardImage',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg1, cardImg3, cardImg2],
       size: '7 sq. ft',
     },
   },
@@ -41,7 +43,7 @@ export const cardList = [
     tip: 'Perfect module design',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg2, cardImg1, cardImg3],
       size: '6 sq. ft',
     },
   },
@@ -51,17 +53,17 @@ export const cardList = [
     type: 'cardImage',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg3, cardImg1, cardImg1],
       size: '6 sq. ft',
     },
   },
   {
     title: 'Card Title',
-    img: cardImg1,
+    img: cardImg2,
     type: 'cardImage',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg2, cardImg1, cardImg1],
       size: '2 sq. ft',
     },
   },
@@ -71,7 +73,7 @@ export const cardList = [
     tip: 'Perfect module design',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg1, cardImg1, cardImg3],
       size: '6 sq. ft',
     },
   },
@@ -81,7 +83,7 @@ export const cardList = [
     type: 'cardImage',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg2, cardImg1, cardImg1],
       size: '6 sq. ft',
     },
   },
@@ -91,7 +93,7 @@ export const cardList = [
     tip: 'Perfect module design',
     details: {
       title: 'Card title',
-      images: [cardImg1, cardImg1, cardImg1],
+      images: [cardImg3, cardImg1, cardImg1],
       size: '6 sq. ft',
     },
   },

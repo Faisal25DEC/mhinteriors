@@ -1,10 +1,13 @@
 import Input from 'components/Input/Input';
 import React from 'react';
 
-const DesignerFormDesktop = () => {
+const DesignerFormDesktop = ({ w }) => {
   const c = 12;
   return (
-    <section className="hidden md:block mt-[20px] mb-[20px] bg-white p-[15px] pb-[35px] rounded-md">
+    <section
+      style={{ width: w || 'auto' }}
+      className="hidden md:block mt-[20px] w-full mb-[20px] bg-white p-[15px] pb-[35px] rounded-md"
+    >
       <h1 className="pl-[20px] py-[25px] text-[25px]  font-semibold text-neutral-700">
         Consult a Designer
       </h1>

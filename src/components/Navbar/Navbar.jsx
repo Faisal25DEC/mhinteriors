@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Icon } from '@iconify/react';
 import { motion } from 'framer-motion';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
@@ -49,6 +49,17 @@ const Navbar = () => {
       },
     },
   };
+  useEffect(() => {
+    if (showSidebar) {
+      document.body.style.overflow = 'hidden'; // Disable scrolling on the body
+    } else {
+      document.body.style.overflow = 'auto'; // Enable scrolling on the body
+    }
+
+    return () => {
+      document.body.style.overflow = 'auto'; // Ensure scrolling is re-enabled when component unmounts
+    };
+  }, [showSidebar]);
   return (
     <>
       <div className="bg-white z-[9999999] shadow-1 w-full fixed top-0 left-0 h-[68px] flex items-center px-2">

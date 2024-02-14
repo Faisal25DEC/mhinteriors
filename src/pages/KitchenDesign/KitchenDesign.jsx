@@ -14,6 +14,9 @@ const KitchenDesign = () => {
         BannerImage={BedroomBanner}
         cardList={cardList}
         heading="Kitchen Designs"
+        bannerHeading={
+          <h1 className="">Finest Modular Kitchens For All Your Needs</h1>
+        }
       />
     </div>
   );

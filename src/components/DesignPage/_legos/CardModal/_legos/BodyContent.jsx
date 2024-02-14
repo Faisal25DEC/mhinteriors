@@ -28,10 +28,10 @@ const BodyContent = ({ idx, cardList, onClose }) => {
             <Close />
           </div>
           <CustomSwiper
-            buttons
+            showButton
             breakpoints={breakpoints}
             paginated={false}
-            swiperSlideContent={currentCard?.details.images.map((item) => (
+            swiperSlideContent={currentCard?.details?.images?.map((item) => (
               <SwiperSlide>
                 <div className="w-full h-full">
                   <img
@@ -46,7 +46,7 @@ const BodyContent = ({ idx, cardList, onClose }) => {
         </div>
         <div className="py-[10px] px-[10px] max-w-[600px] md:py-[20px]  md:pl-[30px] md:pr-[80px] md:overflow-y-scroll  flex flex-col gap-[20px]">
           <h1 className="text-[24px] px-[10px] font-semibold">
-            {currentCard?.details.title}
+            {currentCard?.details?.title}
           </h1>
           <div className="hidden md:flex items-center">
             {modalIconsItems.map(({ Icon }) => (
@@ -68,7 +68,7 @@ const BodyContent = ({ idx, cardList, onClose }) => {
           </button>
           <div className="flex flex-col gap-[10px]">
             <p className="font-bold">Specifications</p>
-            <p className="text-[12px]">Size : {currentCard?.details.size}</p>
+            <p className="text-[12px]">Size : {currentCard?.details?.size}</p>
             <p className="text-[12px]">Shape : Straight</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-2 items-center max-w-[600px] gap-[15px] w-[fit-content] rounded-lg ">

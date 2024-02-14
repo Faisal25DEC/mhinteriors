@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+import { useCallback, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import Close from 'assets/Icons/Global/Close';
 
@@ -15,11 +15,13 @@ const Modal = ({
 }) => {
   const modalVariants = {
     initial: {
-      y: 10,
+      x: '-50%',
+      y: '-45%',
       opacity: 0.5,
     },
     animate: {
-      y: 0,
+      x: '-50%',
+      y: '-50%',
       opacity: 1,
       transition: {
         duration: 0.1,
@@ -27,6 +29,17 @@ const Modal = ({
       },
     },
   };
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = 'hidden'; // Disable scrolling on the body
+    } else {
+      document.body.style.overflow = 'auto'; // Enable scrolling on the body
+    }
+
+    return () => {
+      document.body.style.overflow = 'auto'; // Ensure scrolling is re-enabled when component unmounts
+    };
+  }, [isOpen]);
   const handleClose = () => {
     console.log('onClsoe');
 
@@ -48,7 +61,10 @@ const Modal = ({
   console.log(body);
   return (
     <>
-      <div
+      <motion.div
+        variants={modalVariants}
+        initial="initial"
+        animate="animate"
         style={{ zIndex: customZIndex || '99999999' }}
         className="
 
@@ -60,9 +76,9 @@ const Modal = ({
           "
       >
         {body}
-      </div>
+      </motion.div>
       <div
-        className="fixed z-[9999999] h-[100vh] w-[100vw] top-0 left-0 bg-neutral-700 opacity-70"
+        className="fixed z-[9999999] overflow-hidden h-[100vh] w-[100vw] top-0 left-0 bg-neutral-700 opacity-30"
         onClick={handleClose}
       />
     </>

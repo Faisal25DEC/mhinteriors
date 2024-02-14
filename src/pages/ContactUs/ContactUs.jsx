@@ -30,7 +30,7 @@ const ContactUs = () => (
             mapType="sattelite"
             src="https://www.google.com/maps/embed/v1/search?q=delhi&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
           />
-          <div className="hidden md:block md:w-[40%] w-full md:mt-[0] shadow-2 bg-white">
+          <div className="pb-[20px] hidden md:block md:w-[40%] w-full md:mt-[0] shadow-2 bg-white">
             <DesignerFormDesktop />
             <div className="w-[100%]">
               <DesignerForm w="100%" />

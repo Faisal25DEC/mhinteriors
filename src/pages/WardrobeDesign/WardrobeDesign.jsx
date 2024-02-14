@@ -14,6 +14,9 @@ const WardrobeDesign = () => {
         cardList={cardList}
         BannerImage={BannerImage}
         BannerDesktop="https://super.homelane.com/HL_tiles/banners/desktop/wardrobes.jpg"
+        bannerHeading={
+          <h1 className="">Best in Class Wardrobes That Makes Life Easier</h1>
+        }
       />
     </div>
   );

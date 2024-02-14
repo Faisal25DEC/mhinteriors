@@ -10,7 +10,13 @@ import Hero from './_components/Hero/Hero';
 import DesignerForm from './_components/DesignerForm/DesignerForm';
 import HomeSwipers from './_components/HomeSwipers/HomeSwipers';
 import Estimates from './_components/Estimates/Estimates';
-import { swiperContent1, swiperContent2 } from '.';
+import {
+  swiperBedroomSection,
+  swiperContent1,
+  swiperContent2,
+  swiperKitchenSection,
+  wardrobeSwiperSection,
+} from '.';
 import DesignSession from './_components/DesignSession/DesignSession';
 
 const Home = () => (
@@ -29,11 +35,17 @@ const Home = () => (
       title="End-to-End Offerings"
     />
     <HomeSwipers
-      swiperContent={swiperContent2}
+      swiperContent={swiperKitchenSection}
       title="Modular Kitchen Designs"
     />
-    <HomeSwipers swiperContent={swiperContent1} title="Wardrobe Designs" />
-    <HomeSwipers swiperContent={swiperContent2} title="Living Room Designs" />
+    <HomeSwipers
+      swiperContent={wardrobeSwiperSection}
+      title="Wardrobe Designs"
+    />
+    <HomeSwipers
+      swiperContent={swiperBedroomSection}
+      title="Living Room Designs"
+    />
     <Estimates />
     <div className="w-[95%] md:w-[90%]  m-auto py-[40px] md:py-[80px] flex flex-col gap-[5px]">
       <h1 className="text-center text-[24px] text-neutral-700 font-medium">
