@@ -32,11 +32,11 @@ const DesignPage = ({
             src={BannerDesktop}
             alt="banner"
           />
-          <div className="w-[96%] m-auto flex justify-between items-center absolute left-[50%] translate-x-[-50%] bottom-[15px] md:bottom-[25px] text-white text-[25px] font-bold">
+          <div className="w-[96%] m-auto flex justify-between items-center absolute left-[50%] translate-x-[-50%] bottom-[15px] md:bottom-[25px] text-white text-[18px]  sm:text-[18px] md:text-[25px] font-bold">
             <h1>{heading}</h1>
             <button
               onClick={() => setFormIsOpen(true)}
-              className="p-[10px] block md:hidden bg-primaryC text-white text-[18px] rounded-lg"
+              className=" p-[7.5px] sm:p-[10px] block md:hidden bg-primaryC text-white text-[18px] rounded-lg"
             >
               Book Consultation
             </button>

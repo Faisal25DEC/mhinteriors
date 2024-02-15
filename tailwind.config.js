@@ -23,6 +23,7 @@ module.exports = {
         bgGold: '#FFBB5C',
       },
       screens: {
+        sc0: '0px',
         sc560: '560px',
         maxSc360: { max: '360px' },
         sc600: '600px',
