@@ -4,9 +4,11 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import useCardModal from 'hooks/useCardModal';
 import CardModal from 'components/DesignPage/_legos/CardModal/CardModal';
+import { useNavigate } from 'react-router-dom';
 import { breakpoints } from '.';
 
-const HomeSwipers = ({ swiperContent, title }) => {
+const HomeSwipers = ({ swiperContent, title, url }) => {
+  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
   const onOpen = () => {
     setIsOpen(true);
@@ -37,7 +39,12 @@ const HomeSwipers = ({ swiperContent, title }) => {
     <div className="w-[90%] m-auto py-[20px] flex flex-col gap-[20px]">
       <div className="flex justify-between items-center w-[100%] m-auto">
         <h1 className="text-[20px] font-semibold">{title}</h1>
-        <p className="text-red-500 text-[14px] text-underline">See All</p>
+        <p
+          className="text-red-500 text-[14px] text-underline cursor-pointer"
+          onClick={() => navigate(url)}
+        >
+          See All
+        </p>
       </div>
       <CustomSwiper
         showButton={false}

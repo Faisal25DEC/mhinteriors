@@ -33,18 +33,22 @@ const Home = () => (
       paginated
       swiperContent={swiperContent1}
       title="End-to-End Offerings"
+      url="/design"
     />
     <HomeSwipers
       swiperContent={swiperKitchenSection}
       title="Modular Kitchen Designs"
+      url="/design/kitchen"
     />
     <HomeSwipers
       swiperContent={wardrobeSwiperSection}
       title="Wardrobe Designs"
+      url="/design/wardrobe"
     />
     <HomeSwipers
       swiperContent={swiperBedroomSection}
       title="Living Room Designs"
+      url="/design/bedroom"
     />
     <Estimates />
     <div className="w-[95%] md:w-[90%]  m-auto py-[40px] md:py-[80px] flex flex-col gap-[5px]">
